@@ -7,8 +7,6 @@ Dependencies are managed via Node-RED's built-in Palette Manager. The Docker con
 ## Current Packages
 
 | Package | Purpose |
-***
-
 |---------|---------|
 | `node-red-contrib-flow-manager` | Organizes flows into separate files |
 
