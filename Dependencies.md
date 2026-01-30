@@ -7,8 +7,9 @@ Dependencies are managed via Node-RED's built-in Palette Manager. The Docker con
 ## Current Packages
 
 | Package | Purpose |
+***
+
 |---------|---------|
-| `@flowfuse/node-red-dashboard-2-ui-led` | LED indicator widget for dashboards |
 | `node-red-contrib-flow-manager` | Organizes flows into separate files |
 
 > **Note:** Update this section when new dependencies are merged into the `development` branch.
