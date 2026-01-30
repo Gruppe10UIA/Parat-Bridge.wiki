@@ -1,0 +1,53 @@
+# First Time Setup
+
+## Prerequisites
+
+- [Docker Desktop](https://docs.docker.com/desktop/) installed and running
+- Git installed
+
+## Setup Steps
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Gruppe10UIA/Parat-Bridge.git
+```
+```bash
+cd Parat-Bridge
+```
+
+### 2. Start the container
+
+```bash
+cd Parat-Bridge
+```
+```bash
+docker compose up -d
+```
+
+This will:
+- Pull the Node-RED image (if not already downloaded)
+- Install all npm dependencies automatically
+- Start the Node-RED server
+
+### 3. Access Node-RED
+
+Open your browser and go to:
+
+```
+http://localhost:1880
+```
+
+You should see the Node-RED editor with the project flows loaded.
+
+## Stopping the Container
+
+```bash
+docker compose down
+```
+
+## Next Steps (must add actual links)
+
+- See [git-workflow.md](git-workflow.md) for branch and commit guidelines
+- See [docker-guide.md](docker-guide.md) for more Docker commands
+- See [architecture.md](architecture.md) to understand how the flows work
