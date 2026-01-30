@@ -1,0 +1,40 @@
+# Dependencies
+
+## Overview
+
+Dependencies are managed via Node-RED's built-in Palette Manager. The Docker container automatically installs packages on startup based on `data/package.json`.
+
+## Current Packages
+
+| Package | Purpose |
+|---------|---------|
+| `@flowfuse/node-red-dashboard-2-ui-led` | LED indicator widget for dashboards |
+| `node-red-contrib-flow-manager` | Organizes flows into separate files |
+
+> **Note:** Update this section when new dependencies are merged into the `development` branch.
+
+## Adding a Dependency
+
+1. Open Node-RED at `http://localhost:1880`
+2. Go to **Menu** (top right) → **Manage palette**
+3. Click the **Install** tab
+4. Search for the package and click **Install**
+
+The package will be added to `package.json` automatically.
+
+## Updating a Dependency
+
+1. Go to **Menu** → **Manage palette**
+2. Click the **Nodes** tab
+3. Find the package and click **Update** if available
+
+## Removing a Dependency
+
+1. Go to **Menu** → **Manage palette**
+2. Click the **Nodes** tab
+3. Find the package and click **Remove**
+
+## Notes
+
+- Changes made via Palette Manager are saved to `data/package.json`
+- Check [npmjs.com](https://www.npmjs.com/) for available Node-RED packages (search for `node-red-contrib-`)
