@@ -128,8 +128,8 @@ Timestamp of the most recent Rayvn entry that has been processed. Used by **Filt
 | Property | Value |
 |----------|-------|
 | Type | `number` (Unix timestamp in milliseconds) |
-| Set by | **Set newest timestamp** (Create Initial master_log subflow) |
-| Updated by | **Update newest timestamp** (Append entries to masterLog subflow) |
+| Set by | **Set newest timestamp** (Create Initial master_log Object) |
+| Updated by | **Update newest timestamp** (Append entries to master_log Object) |
 
 Timestamp of the most recent WaSOS message that has been processed. Used by **Filter by time** in the Filter Wasos entries subflow to only fetch messages newer than this value.
 
