@@ -48,6 +48,7 @@ docker compose down
 
 ## Next Steps (must add actual links)
 
-- See [git-workflow.md](git-workflow.md) for branch and commit guidelines
-- See [docker-guide.md](docker-guide.md) for more Docker commands
-- See [architecture.md](architecture.md) to understand how the flows work
+## Next Steps
+- See [Git Workflow](https://github.com/Gruppe10UIA/Parat-Bridge/wiki/git-workflow) for branch and commit guidelines
+- See [Docker Guide](https://github.com/Gruppe10UIA/Parat-Bridge/wiki/docker-guide) for more Docker commands
+- See [Project Structure](https://github.com/Gruppe10UIA/Parat-Bridge/wiki/included-files-and-directories) to understand how the flows work
