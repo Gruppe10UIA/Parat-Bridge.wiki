@@ -62,3 +62,9 @@ After accessing Node-RED, you need to configure credentials for the systems you 
 3. Fill in your WaSOS username, password and chatroom name
 4. Click submit to authenticate and start the bridge
 
+## Error Monitor
+
+An error monitor dashboard is available at `http://localhost:1880/dashboard/page3`.
+It displays the last 10 errors in real-time and sends alerts to both connected systems
+when a connection failure persists for 5 or more consecutive attempts.
+
