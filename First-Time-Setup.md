@@ -52,3 +52,13 @@ docker compose down
 - See [Git Workflow](https://github.com/Gruppe10UIA/Parat-Bridge/wiki/git-workflow) for branch and commit guidelines
 - See [Docker Guide](https://github.com/Gruppe10UIA/Parat-Bridge/wiki/docker-guide) for more Docker commands
 - See [Project Structure](https://github.com/Gruppe10UIA/Parat-Bridge/wiki/included-files-and-directories) to understand how the flows work
+
+## 4. Configure Credentials
+
+After accessing Node-RED, you need to configure credentials for the systems you want to bridge:
+
+1. Open the Parat-Bridge tab in Node-RED
+2. Fill in your Rayvn API credentials
+3. Fill in your WaSOS username, password and chatroom name
+4. Click submit to authenticate and start the bridge
+
