@@ -15,13 +15,15 @@ connection issues without needing to dig into Node-RED logs.
 
 ## Automatic Alerts
 
-When a connection failure persists for **5 or more consecutive attempts**, the system
-automatically sends an alert to both Rayvn and WaSOS to notify that the bridge is
-experiencing issues.
+When a connection failure is detected, the system sends alerts at the following thresholds:
 
-No automatic retry, restart, or fallback behaviour is triggered — the alert is
-informational, and manual intervention is required to resolve the underlying issue.
+- **5 consecutive failures** — first alert sent to both Rayvn and WaSOS
+- **Every 10 failures after that** (i.e. at 15, 25, 35...) — a new alert is sent
 
+> **Note:** These thresholds are subject to change as the error handling system is still being developed.
+
+No automatic retry, restart, or fallback behaviour is triggered — alerts are
+informational and manual intervention is required to resolve the underlying issue.
 ## Checking Logs
 
 For more detailed error information beyond the dashboard, use Docker logs:
