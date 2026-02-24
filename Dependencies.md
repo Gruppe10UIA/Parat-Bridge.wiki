@@ -7,10 +7,10 @@ Dependencies are managed via Node-RED's built-in Palette Manager. The Docker con
 ## Current Packages
 
 | Package | Purpose |
-|---------|---------|
+| --- | --- |
 | `node-red-contrib-flow-manager` | Organizes flows into separate files |
 
-> **Note:** Update this section when new dependencies are merged into the `development` branch.
+> **Note:** Update this table when new dependencies are merged into the `development` branch.
 
 ## Adding a Dependency
 
@@ -19,7 +19,9 @@ Dependencies are managed via Node-RED's built-in Palette Manager. The Docker con
 3. Click the **Install** tab
 4. Search for the package and click **Install**
 
-The package will be added to `package.json` automatically.
+The package will be added to `data/package.json` automatically.
+
+> **Production note:** If the dependency is needed in production, ensure it is also accounted for in the `DOCKERFILE`. See the [Docker Guide](https://github.com/Gruppe10UIA/Parat-Bridge/wiki/docker-guide) for more details.
 
 ## Updating a Dependency
 
@@ -37,3 +39,9 @@ The package will be added to `package.json` automatically.
 
 - Changes made via Palette Manager are saved to `data/package.json`
 - Check [npmjs.com](https://www.npmjs.com/) for available Node-RED packages (search for `node-red-contrib-`)
+
+## Related Pages
+
+- [Docker Guide](https://github.com/Gruppe10UIA/Parat-Bridge/wiki/docker-guide)
+- [Environment Configuration](https://github.com/Gruppe10UIA/Parat-Bridge/wiki/environment-configuration)
+- [Included Files and Directories](https://github.com/Gruppe10UIA/Parat-Bridge/wiki/included-files-and-directories)
