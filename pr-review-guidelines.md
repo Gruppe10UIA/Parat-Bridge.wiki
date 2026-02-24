@@ -41,8 +41,8 @@ When reviewing a PR, check the following:
 ## Merging
 
 - Merge into `development`, never directly into `deployment`
-- Use **Squash and merge** to keep the commit history clean
-- Delete the feature branch after merging
+- Use **Squash and merge** — this is the only merge strategy enabled in the repo
+- Feature branches are deleted automatically after merging
 
 ## Related Pages
 
