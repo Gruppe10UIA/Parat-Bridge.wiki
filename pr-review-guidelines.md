@@ -46,4 +46,4 @@ When reviewing a PR, check the following:
 
 ## Related Pages
 
-- [G
+- [Git Workflow](https://github.com/Gruppe10UIA/Parat-Bridge/wiki/git-workflow)
