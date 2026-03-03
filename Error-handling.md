@@ -47,6 +47,9 @@ docker compose up -d
 ```
 5. **Check Node-RED debug panel** — open the Node-RED editor at `http://localhost:1880` and inspect the debug sidebar for flow-level errors
 
+## Known API Issues
+- **WaSOS login returns HTTP 415** — the WaSOS API requires a `Content-Type: application/json` header on all login requests. Omitting it will result in a 415 Unsupported Media Type error regardless of credentials.
+
 ## Related Pages
 
 - [Environment Configuration](https://github.com/Gruppe10UIA/Parat-Bridge/wiki/environment-configuration)
