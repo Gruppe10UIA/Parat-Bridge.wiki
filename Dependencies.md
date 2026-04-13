@@ -8,7 +8,9 @@ Dependencies are managed via Node-RED's built-in Palette Manager. The Docker con
 
 | Package | Purpose |
 | --- | --- |
+| `flowfuse/node-red-dashboard` | Dashboard UI nodes |
 | `node-red-contrib-flow-manager` | Organizes flows into separate files |
+| `node-red-contrib-uibuilder` | Custom UI builder |
 
 > **Note:** Update this table when new dependencies are merged into the `development` branch.
 
