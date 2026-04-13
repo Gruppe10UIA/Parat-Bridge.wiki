@@ -14,6 +14,14 @@ Dependencies are managed via Node-RED's built-in Palette Manager. The Docker con
 
 > **Note:** Update this table when new dependencies are merged into the `development` branch.
 
+## npm Packages(manual, data/package.json only):
+
+| Package | Purpose |
+| --- | --- |
+| `node-fetch` | HTTP requests in function nodes |
+| `sharp` | Image/video processing |
+| `write-file-atomic` | Atomic file writes for the context store |
+
 ## Adding a Dependency
 
 1. Open Node-RED at `http://localhost:1880`
