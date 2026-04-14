@@ -61,7 +61,7 @@ The `data/` folder contains all Node-RED runtime files.
 - Each flow is stored as a separate JSON file for easier git tracking
 - Never commit credential files — they are gitignored for security
 - When importing a flow, a `flows.json` file may be generated temporarily. This file is later split into the `flows/` and `subflows/` subdirectories. Do not push `flows.json` — only push changes in the flow subfolders
-- The subflows/ directory contains 33 individual subflow definitions, each stored as a separate JSON file.
+- The `subflows/` directory contains 33 individual subflow definitions, each stored as a separate JSON file.
 
 ## Related Pages
 
