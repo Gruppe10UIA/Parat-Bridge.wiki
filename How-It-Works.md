@@ -35,7 +35,7 @@ This ensures orderly delivery without overwhelming either system, and prevents a
 
 ## Related Pages
 
-- [First time setup](First time setup)
-- [Environment Configuration](Environment Configuration)
-- [Parat-Bridge Globale Variables](included-files-and-directories)
-- [Error Handling](Error Handling)
+- [First Time Setup](first-time-setup)
+- [Environment Configuration](environment-configuration)
+- [Parat-Bridge Global Variables](Parat‐Bridge-Global-Variables)
+- [Error Handling](error-handling)
