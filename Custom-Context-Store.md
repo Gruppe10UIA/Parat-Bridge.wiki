@@ -5,9 +5,7 @@
 Parat-Bridge uses a custom Node-RED context store located at `data/custom-scripts/context-store/`. It replaces the default in-memory store with one that automatically persists selected data to disk, so the bridge survives container restarts without any extra code in the flow nodes.
 
 ## File structure
-
-plaintext
-
+```
 context-store/
 ├── index.js           Entry point — implements the Node-RED Context Store API
 └── handlers/
@@ -15,6 +13,7 @@ context-store/
     ├── files.js       Binary file storage (disk-only, no memory)
     ├── persist.js     Queue + connection persistence (atomic writes)
     └── loader.js      Startup loader (pre-loads connections + queue from disk)
+```
 
 
 ## How data is routed
