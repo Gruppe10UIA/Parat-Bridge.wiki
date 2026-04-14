@@ -41,13 +41,15 @@ docker compose up -d --build
 ### Development (docker-compose.yml)
 - Mounts `./data` folder to `/data` in the container
 - Changes to local files are reflected immediately
-- Dependencies install automatically on startup
+- Runs `npm install && npm prune` on every startup to keep packages in sync with `data/package.json`
 - Access at `http://localhost:1880`
+
 
 ### Production (DOCKERFILE)
 - Copies flows, settings, and package.json into the image
 - Installs dependencies at build time
 - No volume mounting — files are baked into the image
+- Installs `ffmpeg` via `apk` before running Node-RED
 
 ## Building for Production
 ```
