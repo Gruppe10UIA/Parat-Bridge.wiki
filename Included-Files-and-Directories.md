@@ -10,8 +10,12 @@ Parat-Bridge/
 └── data/
     ├── flows/
     ├── subflows/
+    ├── uibuilder/
+    ├── custom-scripts/
+    ├── config-nodes.json
     ├── settings.js
-    └── package.json
+    ├── package.json
+    └── package-lock.json
 ```
 
 ## Root Files
@@ -35,6 +39,10 @@ The `data/` folder contains all Node-RED runtime files.
 | `subflows/` | Reusable subflow definitions |
 | `settings.js` | Node-RED runtime configuration |
 | `package.json` | Project dependencies |
+| `uibuilder/` | UI files served by node-red contributor |
+| `custom scripts` | Custom Node-RED modules (eg. Context Store) |
+| `config-nodes.json` | Node-RED configuration nodes |
+| `package-lock.json` | Auto generated dependency lock file |
 
 ### Ignored Files (not committed)
 
@@ -53,6 +61,7 @@ The `data/` folder contains all Node-RED runtime files.
 - Each flow is stored as a separate JSON file for easier git tracking
 - Never commit credential files — they are gitignored for security
 - When importing a flow, a `flows.json` file may be generated temporarily. This file is later split into the `flows/` and `subflows/` subdirectories. Do not push `flows.json` — only push changes in the flow subfolders
+- The subflows/ directory contains 33 individual subflow definitions, each stored as a separate JSON file.
 
 ## Related Pages
 
