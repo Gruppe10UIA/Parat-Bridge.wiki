@@ -34,3 +34,8 @@ The queue manages delivery to the target system:
 This ensures orderly delivery without overwhelming either system, and prevents a slow or failing connection from blocking others.
 
 ## Related Pages
+
+- [First time setup](First time setup)
+- [Environment Configuration](Environment Configuration)
+- [Parat-Bridge Globale Variables](included-files-and-directories)
+- [Error Handling](Error Handling)
