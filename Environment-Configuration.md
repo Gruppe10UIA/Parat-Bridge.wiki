@@ -15,9 +15,9 @@ For available options, see the [Node-RED Settings Documentation](https://nodered
 | Setting | Value | Purpose |
 | --- | --- | --- |
 | `functionExternalModules` | `true` | Allows functions to `require()` npm packages |
-| `http://localhost:1880/dashboard/Index` | Configure connection — enter Rayvn and WaSOS credentials |
-| `http://localhost:1880/dashboard/page3` | Error Monitor — displays the last 10 errors in real-time |
-| `http://localhost:1880/dashboard/test` | Test page — toggle polling for main, WaSOS, and Rayvn, and set a test time |
+| `editorTheme.Projects.enabled` | `false` | required by `node-red-contrib-flow-manager` |
+| `contextStorage.default.module` | `custom-scripts/context-store` | Custom context store with disk persistence |
+| `uibuilder-uibRoot` | `/data/uibuilder`| Sets the root directory for uibuilder UI files |
 
 
 
