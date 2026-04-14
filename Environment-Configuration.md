@@ -15,9 +15,9 @@ For available options, see the [Node-RED Settings Documentation](https://nodered
 | Setting | Value | Purpose |
 | --- | --- | --- |
 | `functionExternalModules` | `true` | Allows functions to `require()` npm packages |
-| `editorTheme.Projects.enabled` | `false` | required by `node-red-contrib-flow-manager` |
+| `editorTheme.projects.enabled` | `false` | required by `node-red-contrib-flow-manager` |
 | `contextStorage.default.module` | `custom-scripts/context-store` | Custom context store with disk persistence |
-| `uibuilder-uibRoot` | `/data/uibuilder`| Sets the root directory for uibuilder UI files |
+| `uibuilder.uibRoot` | `/data/uibuilder`| Sets the root directory for uibuilder UI files |
 
 
 
