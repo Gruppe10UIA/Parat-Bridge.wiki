@@ -43,25 +43,38 @@ Directories are created automatically on startup if they don't exist.
 ### Startup Behavior
 When Node-RED starts, the context store loads all persisted connections and queue entries from disk into memory before any flows are deployed. This means function nodes can immediately read `parat_bridge.connections` and `parat_bridge.queue` without worrying about load order or race conditions.
 
-## Updating a Dependency
+### Usage in Function Nodes
 
-1. Go to **Menu** → **Manage palette**
-2. Click the **Nodes** tab
-3. Find the package and click **Update** if available
+```
+// Connections — automatically persisted to disk
+global.set("parat_bridge.connections.my_conn.status", "active");
+const status = global.get("parat_bridge.connections.my_conn.status");
 
-## Removing a Dependency
+// Queue — automatically persisted to disk
+global.set("parat_bridge.queue.entry_queue", updatedArray);
+const queue = global.get("parat_bridge.queue.entry_queue");
 
-1. Go to **Menu** → **Manage palette**
-2. Click the **Nodes** tab
-3. Find the package and click **Remove**
+// Binary files — disk only, no memory usage
+global.set("files.report.pdf", binaryBuffer);
+const file = global.get("files.report.pdf"); // returns Buffer or null
 
-## Notes
+// Everything else — normal in-memory, no persistence
+global.set("my_temp_var", 123);
+```
+### Configuration
 
-- Changes made via Palette Manager are saved to `data/package.json`
-- Check [npmjs.com](https://www.npmjs.com/) for available Node-RED packages (search for `node-red-contrib-`)
+The store is registered in `data/settings.js`:
+```
+contextStorage: {
+    default: {
+        module: require("/data/custom-scripts/context-store")
+    }
+}
+```
+
 
 ## Related Pages
 
-- [Docker Guide](https://github.com/Gruppe10UIA/Parat-Bridge/wiki/docker-guide)
 - [Environment Configuration](https://github.com/Gruppe10UIA/Parat-Bridge/wiki/environment-configuration)
 - [Included Files and Directories](https://github.com/Gruppe10UIA/Parat-Bridge/wiki/included-files-and-directories)
+- [Parat-Bridge Global Variables](https://github.com/Gruppe10UIA/Parat-Bridge/wiki/Parat%E2%80%90Bridge-Global-Variables)
