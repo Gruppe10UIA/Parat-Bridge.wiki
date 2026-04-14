@@ -2,7 +2,7 @@
 
 ## Overview
 
-Parat-Bridge uses a custom Node-RED context store located at `data/custom-scripts/context-store/`. It replaces the default in-memory store with one that automatically persists selected data to disk, so the bridge survives container restarts without any extra code in the flow nodes.
+Parat-Bridge uses a custom Node-RED context store located at `data/custom-scripts/context-store/`. It replaces the default in-memory store with one that automatically persists selected data to disk, so the bridge survives container restarts without any extra code in the flow nodes. All disk writes are synchronous and atomic, ensuring no data is lost if the container crashes mid-write.
 
 ## File structure
 ```
@@ -26,6 +26,8 @@ context-store/
 | `parat_bridge` | Yes | Both queue + all connections | Atomic |
 | `files.<filename>` | No | `files/<filename>` | Standard |
 | Anything else | Yes | No | — |
+
+Atomic writes use a write-temp-then-rename strategy, meaning a file is never left in a partially written state. Either the full new value is on disk, or the previous value remains intact.
 
 ## Disk locations
 
