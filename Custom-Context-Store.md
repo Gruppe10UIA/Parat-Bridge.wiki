@@ -29,16 +29,19 @@ context-store/
 
 ## Disk locations
 
-All persisted data lives under `data/bridge-files/`:
-
-1. Open Node-RED at `http://localhost:1880`
-2. Go to **Menu** (top right) → **Manage palette**
-3. Click the **Install** tab
-4. Search for the package and click **Install**
-
-The package will be added to `data/package.json` automatically.
-
-> **Production note:** If the dependency is needed in production, ensure it is also accounted for in the `DOCKERFILE`. See the [Docker Guide](https://github.com/Gruppe10UIA/Parat-Bridge/wiki/docker-guide) for more details.
+```
+/data/bridge-files/
+├── queue.json
+├── connections/
+│   ├── rayvn-abc123_wasos-456.json
+│   └── ...
+└── files/
+    ├── abc123.pdf
+    └── ...
+```
+Directories are created automatically on startup if they don't exist.
+### Startup Behavior
+When Node-RED starts, the context store loads all persisted connections and queue entries from disk into memory before any flows are deployed. This means function nodes can immediately read `parat_bridge.connections` and `parat_bridge.queue` without worrying about load order or race conditions.
 
 ## Updating a Dependency
 
