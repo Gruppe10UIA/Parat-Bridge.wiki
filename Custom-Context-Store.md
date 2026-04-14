@@ -22,9 +22,9 @@ context-store/
 | --- | --- |--- |--- |
 | `parat_bridge.connections.<name>.*` | Yes | `connections/<name>.json` | Atomic |
 | `parat_bridge.connections` | Yes | All `connections/*.json + stale cleanup` | Atomic |
-| `parat_bridge.queue*` | Yes | `queue.json` | Atomic |
+| `parat_bridge.queue.*` | Yes | `queue.json` | Atomic |
 | `parat_bridge` | Yes | Both queue + all connections | Atomic |
-| files.<filename> | No | `files/<filename>` | Standard |
+| `files.<filename>` | No | `files/<filename>` | Standard |
 | Anything else | Yes | No | — |
 
 ## Disk locations
