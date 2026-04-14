@@ -15,10 +15,10 @@ Connections are persisted to disk by the custom context store, so they survive c
 
 The bridge polls both systems every 3 seconds. For each active connection the polling cycle works like this:
 
-1. Fetch - call the system API's to get new entries
-2. Normalize - convert raw response into a standard Parat-Bridge entry format
-3. Filter - discard entries that are stale, already transferred, or would cause loop
-4. Enqueue - push valid entries onto the queue for delivery
+1. **Fetch** - call the system API's to get new entries
+2. **Normalize** - convert raw response into a standard Parat-Bridge entry format
+3. **Filter** - discard entries that are stale, already transferred, or would cause loop
+4. **Enqueue** - push valid entries onto the queue for delivery
 
 
 ## Queue
