@@ -12,9 +12,9 @@ For available options, see the [Node-RED Settings Documentation](https://nodered
 
 ## Current Settings
 
-| Setting | Description | Description |
+| Setting | Value | Purpose |
 | --- | --- | --- |
-| `http://localhost:1880` | Node-RED editor |
+| `functionExternalModules` | `true` | Allows functions to `require()` npm packages |
 | `http://localhost:1880/dashboard/Index` | Configure connection — enter Rayvn and WaSOS credentials |
 | `http://localhost:1880/dashboard/page3` | Error Monitor — displays the last 10 errors in real-time |
 | `http://localhost:1880/dashboard/test` | Test page — toggle polling for main, WaSOS, and Rayvn, and set a test time |
